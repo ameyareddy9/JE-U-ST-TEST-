@@ -1,0 +1,24 @@
+{
+  "name": "je-u-st-test-",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/ameyareddy9/JE-U-ST-TEST-#readme",
+  "bugs": {
+    "url": "https://github.com/ameyareddy9/JE-U-ST-TEST-/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ameyareddy9/JE-U-ST-TEST-.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.20",
+    "jest": "^30.5.2"
+  }
+}
